@@ -2,7 +2,7 @@
 
 Project hub. The root page links to each project:
 
-- `chronicle/`
+- `rememer/`
 - `duel-archives/`
 - `ledger/`, `desk/`, `pocket/`, `poker/`
 - `mister-tidy/`
