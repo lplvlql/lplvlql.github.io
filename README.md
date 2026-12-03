@@ -7,7 +7,7 @@ Project hub. The root page links to each project:
 - `ledger/`
 - `pppoker/`
 - `mister-tidy/`
-- `usual-time/`
+- `usueme/`
 
 Shared files: `page.css` (all styles), `page.js` (the row of section numbers and the row of links), `engine.js` (dotted backgrounds). Plain static files, no build step, served by GitHub Pages.
 
