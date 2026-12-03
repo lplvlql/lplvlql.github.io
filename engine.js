@@ -23,7 +23,7 @@ function scatterHomes(minDist) {
   return homes;
 }
 // A dotted cube: grid x grid dots on each of six faces, half-size h.
-// Shared by the ledger family of pages.
+// Shared by the piipii family of pages.
 function dotCube(pts, rng, h, grid) {
   for (var i = 0; i < grid; i++) for (var j = 0; j < grid; j++) {
     var a = -h + (i + 0.5) * 2 * h / grid + (rng() - 0.5) * 2;

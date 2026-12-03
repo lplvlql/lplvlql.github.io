@@ -4,7 +4,7 @@ Project hub. The root page links to each project:
 
 - `rememer/`
 - `duel-archives/`
-- `ledger/`
+- `piipii/`
 - `pppoker/`
 - `mister-tidy/`
 - `usueme/`
