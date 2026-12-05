@@ -19,13 +19,13 @@
       <p class="status">complete</p>
       <h2>feed <span>decay, diffusion, routing</span></h2>
       <p class="status">complete</p>
-      <h2>speed <span>intervals, random, glitch</span></h2>
+      <h2>speed <span>intervals, figures</span></h2>
       <p class="status">complete</p>
       <h2>drift <span>am / fm, mod / env</span></h2>
       <p class="status">in progress</p>
       <h2>dirt <span>ana / ada</span></h2>
       <p class="status">in progress</p>
-      <h2>grain <span>pitch / stretch, random, glitch</span></h2>
+      <h2>grain <span>pitch / stretch, figures</span></h2>
       <p class="status">complete</p>
       <h2>physical <span>production</span></h2>
       <p class="status">planned</p>
@@ -111,17 +111,17 @@ startBackground(scatterHomes(384), function (pts, rng) {
 // Pedal model: the controls set a state and the chain blocks show the
 // signal path for it. Position names run left to right, noon in the middle.
 (function () {
-  var semis = ["glitch drag", "random down", "−12 st", "−7 st", "−5 st", "1×", "+5 st", "+7 st", "+12 st", "random up", "glitch race"];
+  var semis = ["−12 st", "−7 st", "−5 st", "1×", "+5 st", "+7 st", "+12 st"];
   var POSITIONS = {
     time: ["phrase forward", "live", "25 ms", "50 ms", "125 ms", "250 ms", "375 ms", "500 ms", "1 s", "1 s reverse", "phrase reverse"],
     feed: ["dense diffusion", "loose diffusion", "slow fade", "medium fade", "fast fade", "one repeat", "fast fade", "medium fade", "slow fade", "loose diffusion", "dense diffusion"],
-    speed: semis,
-    mod: ["fast flutter", "flutter", "strong", "medium", "mild", "off", "mild", "medium", "strong", "flutter", "fast flutter"],
-    env: ["destabilize", "stabilize", "dive", "scoop", "bloom", "off", "bloom", "scoop", "dive", "stabilize", "destabilize"],
-    ana: ["failing supply", "brownout", "starve", "sag", "give", "off", "edge", "crunch", "fuzz", "misbias", "rectify"],
-    ada: ["clock stall", "clock slip", "crush", "crunch", "grain", "off", "edge", "overflow", "wrap", "fold", "bit fracture"],
-    pitch: semis,
-    stretch: ["glitch drag", "random down", "2×", "3/2×", "4/3×", "1×", "3/4×", "2/3×", "1/2×", "random up", "glitch race"]
+    speed: ["stop", "decelerate"].concat(semis, ["accelerate", "start"]),
+    mod: ["32 Hz", "16 Hz", "8 Hz", "4 Hz", "2 Hz", "off", "2 Hz", "4 Hz", "8 Hz", "16 Hz", "32 Hz"],
+    env: ["choke", "bow", "duck −24 dB", "duck −12 dB", "duck −6 dB", "off", "scoop −50 c", "scoop −100 c", "scoop −200 c", "excite", "droop"],
+    ana: ["failing supply", "brownout", "sag 3", "sag 2", "sag 1", "off", "fuzz 1", "fuzz 2", "fuzz 3", "misbias", "rectify"],
+    ada: ["clock stall", "clock slip", "crush 3", "crush 2", "crush 1", "off", "hot 1", "hot 2", "hot 3", "wrap", "fold"],
+    pitch: ["ladder", "flip"].concat(semis, ["flip", "ladder"]),
+    stretch: ["freeze", "repeat", "2×", "3/2×", "4/3×", "1×", "3/4×", "2/3×", "1/2×", "skip", "lapse"]
   };
   var knob = { time: 5, feed: 5, speed: 5, drift: 5, dirt: 5, grain: 5 };
   var up = { dry: true, mod: true, voice: true, transport: true };
