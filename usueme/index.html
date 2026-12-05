@@ -116,10 +116,10 @@ startBackground(scatterHomes(384), function (pts, rng) {
     time: ["phrase forward", "live", "25 ms", "50 ms", "125 ms", "250 ms", "375 ms", "500 ms", "1 s", "1 s reverse", "phrase reverse"],
     feed: ["dense diffusion", "loose diffusion", "slow fade", "medium fade", "fast fade", "one repeat", "fast fade", "medium fade", "slow fade", "loose diffusion", "dense diffusion"],
     speed: ["stop", "decelerate"].concat(semis, ["accelerate", "start"]),
-    mod: ["32 Hz", "16 Hz", "8 Hz", "4 Hz", "2 Hz", "off", "2 Hz", "4 Hz", "8 Hz", "16 Hz", "32 Hz"],
-    env: ["choke", "bow", "duck −24 dB", "duck −12 dB", "duck −6 dB", "off", "scoop −50 c", "scoop −100 c", "scoop −200 c", "excite", "droop"],
-    ana: ["failing supply", "brownout", "sag 3", "sag 2", "sag 1", "off", "fuzz 1", "fuzz 2", "fuzz 3", "misbias", "rectify"],
-    ada: ["clock stall", "clock slip", "crush 3", "crush 2", "crush 1", "off", "hot 1", "hot 2", "hot 3", "wrap", "fold"],
+    mod: ["fast flutter", "flutter", "strong", "medium", "mild", "off", "mild", "medium", "strong", "flutter", "fast flutter"],
+    env: ["choke", "bow", "deep duck", "duck", "light duck", "off", "light scoop", "scoop", "deep scoop", "excite", "droop"],
+    ana: ["failing supply", "brownout", "heavy sag", "sag", "light sag", "off", "light fuzz", "fuzz", "heavy fuzz", "misbias", "rectify"],
+    ada: ["clock stall", "clock slip", "heavy crush", "crush", "light crush", "off", "light hot", "hot", "heavy hot", "wrap", "fold"],
     pitch: ["ladder", "flip"].concat(semis, ["flip", "ladder"]),
     stretch: ["freeze", "repeat", "2×", "3/2×", "4/3×", "1×", "3/4×", "2/3×", "1/2×", "skip", "lapse"]
   };
