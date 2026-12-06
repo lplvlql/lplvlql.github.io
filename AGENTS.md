@@ -1,9 +1,20 @@
 # lplvlql.github.io
 
-Static project hub on GitHub Pages: one folder per project, named like its repo.
+## Map
+
+- `index.html`: the hub, one link per project.
+- `<project>/index.html`: one folder per project, named like its repo.
+- `page.css` all styles, `page.js` the section numbers and link row,
+  `engine.js` the dotted backgrounds. Plain static files, no build step.
+
+## Commands
 
 - Check: `python3 -m http.server 8000`, then open each changed page.
-- Shared styles in `page.css`, nav in `page.js`, backgrounds in `engine.js`.
-  No build step, no frameworks.
-- Pushing to `main` publishes the site, so push only what the user asked for.
+- Deploy: pushing to `main` publishes the site on GitHub Pages.
+
+## Rules
+
+- Push only what the owner asked for: a push is a deploy.
 - A new or renamed project gets a folder here and a link on `index.html`.
+- Each page shows its project's current status; read the project's repo,
+  never edit it from here.
