@@ -10,6 +10,7 @@
 ## Commands
 
 - Check: `python3 -m http.server 8000`, then open each changed page.
+- Final test, walk through: the check above is it. After the push, open the changed pages on the live site.
 - Deploy: pushing to `main` publishes the site on GitHub Pages.
 
 ## Rules
